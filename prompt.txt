@@ -1,0 +1,61 @@
+# BONUS — ELITE PRESENTATION & SIGNATURE EXPERIENCES
+
+Take AIRCLAIR beyond a normal website. Add these carefully designed experiences:
+
+## 1. Signature Intro
+Create a short, elegant AIRCLAIR introduction animation with refined typography and a smooth transition into the homepage. Keep it lightweight and never force visitors to wait.
+
+## 2. Interactive Earth Experience
+Make the 3D Earth a signature feature:
+- Smooth rotation and dragging.
+- Beautiful day/night lighting.
+- High-quality textures.
+- Elegant atmosphere and cloud details.
+- Smooth zoom interactions.
+- Clear interactive instructions.
+- Excellent performance without lag.
+
+## 3. Intelligent Data Storytelling
+Transform environmental statistics into beautiful interactive visualizations:
+- Pollution indicators.
+- PM2.5 explanations.
+- Air quality comparisons.
+- Health and environmental impacts.
+- Animated charts and meaningful data transitions.
+
+Use reliable sources for statistics. Display source names and dates where appropriate. Never invent statistics or present illustrative data as real measurements.
+
+## 4. Scroll-Based Storytelling
+Create a memorable journey through the website:
+- Each section introduces a new idea.
+- Smooth transitions between topics.
+- Carefully timed animations.
+- Beautiful visual explanations.
+- Clear connections between pollution, health, and environmental action.
+
+## 5. Presentation-Ready Experience
+Prepare the website for a live project presentation:
+- Ensure the homepage loads reliably.
+- Eliminate layout shifts.
+- Prevent broken 3D assets.
+- Ensure all buttons and navigation work.
+- Add elegant loading and error states.
+- Make the experience work without internet-dependent assets where reasonably possible.
+- Keep interactions intuitive and predictable.
+
+## 6. Final Creative Polish
+Review the website like an award-winning creative director.
+
+Look for every detail that makes it feel unfinished:
+- Inconsistent spacing.
+- Weak typography.
+- Cheap-looking effects.
+- Uneven section transitions.
+- Poor contrast.
+- Low-quality imagery.
+- Inconsistent buttons.
+- Unnecessary visual clutter.
+
+Fix these details without compromising performance, accessibility, or the original project functionality.
+
+The final result must feel cohesive, credible, memorable, and presentation-ready.

@@ -1,0 +1,27 @@
+﻿<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="L'air qui nous entoure : comprendre ce qu'est l'air, la pollution atmosphérique, ses causes, ses impacts et les actions concrètes pour respirer un air plus sain. Un site éducatif et interactif." />
+  <meta name="theme-color" content="#f6f8f6" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <title>Airclair - L'air qui nous entoure et la pollution de l'air</title>
+  <script>
+    (function () {
+      var theme = 'light';
+      try { theme = window.localStorage.getItem('airclair-theme') || 'light'; } catch (e) {}
+      if (theme !== 'dark' && theme !== 'light') theme = 'light';
+      document.documentElement.setAttribute('data-theme', theme);
+      var meta = document.querySelector('meta[name="theme-color"]');
+      if (meta) meta.setAttribute('content', theme === 'dark' ? '#070e12' : '#f6f8f6');
+    })();
+  </script>
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+  <div id="root"></div>
+  <script src="/assets/vendor/three.min.js"></script>
+  <script type="module" src="/src/main.jsx"></script>
+</body>
+</html>
